@@ -1,0 +1,11 @@
+*.hex
+*.elf
+*.bin
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
